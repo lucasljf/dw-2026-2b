@@ -19,7 +19,7 @@ mysqli_stmt_bind_param($comando, "si", $nome_grupo, $idtrabalho);
 mysqli_stmt_execute($comando);
 
 //idgrupo que acabou de ser criado/inserido
-$idgrupo = mysqli_insert_id($conexao);
+$idgrupo = mysqli_stmt_insert_id($comando);
 
 // echo $idtrabalho;
 // echo "<br>";
